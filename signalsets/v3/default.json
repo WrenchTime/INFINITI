@@ -214,22 +214,26 @@
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "0201"}, "freq": 5,
   "signals": [
     {"id": "INFINITI_TP_FL_V2",  "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"},
-    {"id": "INFINITI_FL_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
+    {"id": "INFINITI_FL_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"},
+    {"id": "INFINITI_TP_FL_758", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Front left tire pressure"}
   ]},
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "0202"}, "freq": 5,
   "signals": [
     {"id": "INFINITI_TP_FR_V2",  "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"},
-    {"id": "INFINITI_FR_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
+    {"id": "INFINITI_FR_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"},
+    {"id": "INFINITI_TP_FR_758", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Front right tire pressure"}
   ]},
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "0203"}, "freq": 5,
   "signals": [
     {"id": "INFINITI_TP_RR_V2",  "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"},
-    {"id": "INFINITI_RR_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
+    {"id": "INFINITI_RR_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"},
+    {"id": "INFINITI_TP_RR_758", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Rear right tire pressure"}
   ]},
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "0204"}, "freq": 5,
   "signals": [
     {"id": "INFINITI_TP_RL_V2",  "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"},
-    {"id": "INFINITI_RL_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
+    {"id": "INFINITI_RL_TIRE_P", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4,               "unit": "psi" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"},
+    {"id": "INFINITI_TP_RL_758", "path": "Tires", "fmt": { "len": 8, "max": 63.75, "div": 4, "nullmin": 0, "unit": "psi" }, "name": "Rear left tire pressure"}
   ]},
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "020D"}, "freq": 5,
   "signals": [
@@ -250,7 +254,7 @@
 { "hdr": "75C", "rax": "77C", "fcm1": true, "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
     {"id": "INFINITI_STEER_ANG",              "path": "Engine",   "fmt": {"bix": 16,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "degrees"           }, "name": "Steer angle"},
-    {"id": "INFINITI_VSS_V3",                 "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "INFINITI_VSS_V3",                 "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed",                     "suggestedMetric": "speed"},
     {"id": "INFINITI_SELECTOR_POS",           "path": "Engine",   "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                        "unit": "scalar"            }, "name": "Selector position"},
     {"id": "INFINITI_HEAD_LAMP",              "path": "Engine",   "fmt": {"bix": 56,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Head lamp"},
     {"id": "INFINITI_REVERSE",                "path": "Engine",   "fmt": {"bix": 57,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Reverse"},
@@ -785,7 +789,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1406"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"}
+    {"id": "INFINITI_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "140E"}, "freq": 1,
   "signals": [
@@ -841,8 +845,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2095"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_EOT",     "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
-    {"id": "INFINITI_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "INFINITI_EOT", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2170"}, "freq": 0.25,
   "signals": [
@@ -1144,7 +1147,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2007"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_EOT_DA15", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "INFINITI_EOT_DA15", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2030"}, "freq": 1,
   "signals": [
@@ -1168,7 +1171,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2113"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Oil temperature"}
+    {"id": "INFINITI_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2161"}, "freq": 1,
   "signals": [
@@ -1268,7 +1271,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "111F"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_EOT_V2", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "INFINITI_EOT_V2", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1207"}, "freq": 1,
   "signals": [
@@ -1328,7 +1331,7 @@
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "1102"}, "freq": 0.25,
   "signals": [
-    {"id": "INFINITI_VSS_DADA", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "INFINITI_VSS_DADA", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "1104"}, "freq": 1,
   "signals": [
@@ -2225,7 +2228,7 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF05"}, "freq": 5,
   "signals": [
-    {"id": "INFINITI_HVBAT_V_V2", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery voltage"}
+    {"id": "INFINITI_HVBAT_V_V2", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF06"}, "freq": 1,
   "signals": [
@@ -2237,7 +2240,7 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF08"}, "freq": 1,
   "signals": [
-    {"id": "INFINITI_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1676, "min": -1600, "div": 20, "add": -1600, "unit": "amps" }, "name": "High voltage battery current"}
+    {"id": "INFINITI_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1676, "min": -1600, "div": 20, "add": -1600, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF09"}, "freq": 1,
   "signals": [
